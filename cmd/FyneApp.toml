@@ -1,0 +1,8 @@
+Website = "https://github.com/yourorg/vanus-scrutator"
+ID = "com.yourorg.vanus-scrutator"
+
+[Details]
+  Icon = "Icon.png"
+  Name = "Vanus Scrutator"
+  Version = "0.6.3"
+  Build = 63
